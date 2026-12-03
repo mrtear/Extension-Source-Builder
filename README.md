@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/yuzono/aniyomi-extensions">
+  <a href="https://github.com/yuzono/anime-extensions">
     <img src="https://avatars.githubusercontent.com/u/209217388" alt="Yuzono" height="100">
   </a>
   <img src="https://i.ibb.co/Z6kXZ1mc/androidstudio-1024x1024.png" alt="Logo" height="100">
@@ -45,5 +45,5 @@ Extension-Source Builder is a Google Colab notebook designed to easily build APK
 
 ---
 <p align="center">
-  Crafted with ❤️ using AI for the Tachiyomi community by <a href="https://github.com/mrtear">me</a>
+  Built for the community
 </p>
